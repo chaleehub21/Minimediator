@@ -8,7 +8,7 @@
   </PropertyGroup>
 
   <PropertyGroup>
-    <PackageId>MiniMediator</PackageId>
+    <PackageId>Chaleehub21.MiniMediator</PackageId>
     <Version>1.0.0</Version>
     <Authors>wasupol.s</Authors>
     <Description>A small, from-scratch in-process mediator for .NET 8 (request/handler, notifications, pipeline behaviors) - an MIT-licensed MediatR-style replacement.</Description>
